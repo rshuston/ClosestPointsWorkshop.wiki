@@ -8,6 +8,7 @@ This application was done as an experiment in illustrating how different algorit
 4. Divide and Conquer - An efficient matching of points where the points are ordered by their x position and then recursively bisected into smaller regions until the point set is sufficiently small to easily search. This solution can be test-driven provided the developer has worked out the algorithm a priori (i.e., the critical operations of the algorithm are test-driven, and then the integration of those operations is test-driven). This method is O(n log n).
 
 The performance of the Divide and Conquer algorithm is affected by the acceptable size of the "sufficiently small" point region that terminates the recursive bisection operation. The application allows for selecting 3-point, 5-point, and 7-point sizes as a means of comparing these performance differences.
+
 The following diagram illustrates the architecture of the application:
 
 [[https://github.com/rshuston/ClosestPointsWorkshop/blob/master/ProjectArtwork/Architecture.png]]
