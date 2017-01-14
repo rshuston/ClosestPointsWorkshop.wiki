@@ -11,7 +11,7 @@ The performance of the Divide and Conquer algorithm is affected by the acceptabl
 
 The following diagram illustrates the architecture of the application:
 
-[[https://github.com/rshuston/ClosestPointsWorkshop/blob/master/ProjectArtwork/Architecture.png]]
+[[https://github.com/rshuston/ClosestPointsWorkshop/blob/master/images/Architecture.png]]
 
 The cyan entities are the standard Mac OS X Cocoa components that are developed using Interface Builder, and the yellow entities are components that are developed using test-driven development methods. One key class that aids in connecting the two realms is the ViewControllerLogic class. Whereas the Cocoa MVC paradigm separates the UI operations from the data model operations, the additional "Logic" layer provides a well-defined bridge between the Interface-Builder-driven development of the Cocoa components and the test-driven development components of the application logic and operation.
 
